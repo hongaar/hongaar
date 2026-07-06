@@ -1,4 +1,6 @@
-👋 Hi, Joram here. I'm an experienced software engineer and I love to work with dynamic teams to build great products. I love to iterate fast and experiment, but also deeply care about the tiny details.
+👋 Hi, Joram here. I'm an experienced software engineer who works with dynamic teams
+to build stunning products. I love to iterate fast and experiment, but also deeply
+care about the last tiny details.
 
 ---
 
