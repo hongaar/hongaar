@@ -4,6 +4,14 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Joram van den Boezem</title>
+    <meta
+      name="description"
+      content="Software engineer who loves to iterate fast and care about the last tiny details."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👋</text></svg>"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,6 +19,24 @@
       rel="stylesheet"
     />
     <style>
+      :root {
+        --ink: #1a1a1a;
+        --muted: #6b6b6b;
+        --line: #d4d4d4;
+        --hover: #f5f4f0;
+        --paper: #fff;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #e8e6e1;
+          --muted: #9a9790;
+          --line: #4a4844;
+          --hover: #24231f;
+          --paper: #171614;
+        }
+      }
+
       body {
         margin: 0;
         padding: 2rem;
@@ -18,13 +44,26 @@
         font-family: "Fira Sans", sans-serif;
         font-weight: 400;
         line-height: 1.6;
-        color: #1a1a1a;
-        background: #fff;
+        color: var(--ink);
+        background: var(--paper);
       }
 
       a {
         font-family: "Fira Code", monospace;
         color: inherit;
+        text-decoration-color: var(--line);
+        text-underline-offset: 0.2em;
+        transition: text-decoration-color 0.2s;
+
+        &:hover {
+          text-decoration-color: currentColor;
+        }
+
+        &:focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+          border-radius: 2px;
+        }
       }
 
       p {
@@ -35,18 +74,225 @@
           margin-bottom: 0;
         }
       }
+
+      .wave {
+        display: inline-block;
+        transform-origin: 70% 70%;
+        animation: wave 1.8s ease-in-out 0.4s;
+      }
+
+      @keyframes wave {
+        0%,
+        60%,
+        100% {
+          transform: rotate(0);
+        }
+        10%,
+        30% {
+          transform: rotate(14deg);
+        }
+        20%,
+        40% {
+          transform: rotate(-8deg);
+        }
+        50% {
+          transform: rotate(10deg);
+        }
+      }
+
+      .links a {
+        white-space: nowrap;
+      }
+
+      .links svg {
+        width: 0.85em;
+        height: 0.85em;
+        margin-right: 0.35em;
+        vertical-align: -0.05em;
+        fill: currentColor;
+      }
+
+      h2 {
+        margin: 2.5rem 0 0.75rem;
+        font-family: "Fira Code", monospace;
+        font-size: 0.85rem;
+        font-weight: 400;
+        color: var(--muted);
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(10em, 1fr));
+        gap: 0.25rem;
+        margin: 0 -0.75rem;
+        padding: 0;
+        list-style: none;
+
+        li {
+          animation: rise 0.5s ease-out backwards;
+
+          &:nth-child(2) {
+            animation-delay: 0.05s;
+          }
+          &:nth-child(3) {
+            animation-delay: 0.1s;
+          }
+          &:nth-child(4) {
+            animation-delay: 0.15s;
+          }
+          &:nth-child(5) {
+            animation-delay: 0.2s;
+          }
+          &:nth-child(6) {
+            animation-delay: 0.25s;
+          }
+        }
+
+        a {
+          display: block;
+          height: 100%;
+          box-sizing: border-box;
+          padding: 0.75rem;
+          border-radius: 0.5rem;
+          text-decoration: none;
+          transition: background-color 0.2s;
+
+          &:hover {
+            background: var(--hover);
+
+            .logo {
+              transform: translateY(-2px) rotate(-4deg);
+            }
+
+            .name {
+              text-decoration-color: currentColor;
+            }
+          }
+        }
+
+        .logo {
+          display: block;
+          width: 2.25rem;
+          height: 2.25rem;
+          margin-bottom: 0.5rem;
+          font-size: 1.9rem;
+          line-height: 2.25rem;
+          text-align: center;
+          object-fit: contain;
+          transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+        }
+
+        .name {
+          text-decoration: underline;
+          text-decoration-color: transparent;
+          text-underline-offset: 0.2em;
+          transition: text-decoration-color 0.2s;
+        }
+
+        small {
+          display: block;
+          margin-top: 0.15rem;
+          font-family: "Fira Sans", sans-serif;
+          font-size: 0.85rem;
+          line-height: 1.4;
+          color: var(--muted);
+        }
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
     </style>
   </head>
   <body>
     <p>
-      👋 Hi, Joram here. I'm an experienced software engineer who works with
-      dynamic teams to build stunning products. I love to iterate fast and
-      experiment, but also deeply care about the last tiny details.
+      <span class="wave" aria-hidden="true">👋</span> Hi, Joram here. I'm an
+      experienced software engineer who works with dynamic teams to build
+      stunning products. I love to iterate fast and experiment, but also deeply
+      care about the last tiny details.
     </p>
-    <p>
-      <a href="https://www.linkedin.com/in/joramvandenboezem/">linkedin</a> · 
-      <a href="https://github.com/hongaar">github</a> · 
-      <a href="https://stackshare.io/hongaar">stackshare</a>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/joramvandenboezem/"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+          /></svg
+        >linkedin</a
+      >
+      ·
+      <a href="https://github.com/hongaar"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+          /></svg
+        >github</a
+      >
+      ·
+      <a href="https://stackshare.io/hongaar"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M17.209 6.697c-.035-.274 0-.594 0-.594v-.01c.141-.714.771-1.254 1.525-1.254.005 0 .009.001.014.001h.002c.859 0 1.557.698 1.557 1.556s-.697 1.556-1.557 1.556c-.003 0-.006-.001-.009-.001h-.007c-.742-.001-1.38-.526-1.525-1.254zM24 1.54v20.92c0 .851-.646 1.54-1.443 1.54H1.444C.647 24 0 23.311 0 22.46V1.54C0 .69.647 0 1.444 0h21.113C23.354 0 24 .69 24 1.54zm-2.303 16.007c0-1.636-1.326-2.962-2.961-2.962-1.317 0-2.477.87-2.844 2.134h-1.758l-2.74-4.717-.002-.004.002-.004 2.736-4.709h1.748c.457 1.571 2.102 2.474 3.673 2.017 1.571-.457 2.475-2.102 2.017-3.673-.457-1.571-2.102-2.474-3.672-2.017a2.9638 2.9638 0 0 0-2.018 2.017h-2.665l-.026-.016-3.227 5.552-.025.042H8.018c-.457-1.571-2.102-2.474-3.673-2.016-1.571.458-2.474 2.102-2.017 3.673.458 1.571 2.103 2.474 3.673 2.017.973-.283 1.733-1.045 2.017-2.017h1.961l3.208 5.52.015-.009h2.69a2.9592 2.9592 0 0 0 2.842 2.134h.002c1.636 0 2.961-1.326 2.961-2.962zm-2.933-1.619c-.743.002-1.381.526-1.527 1.254-.004.029-.004.057-.007.085-.004.017-.015.029-.018.046-.041.301 0 .602 0 .602.173.842.995 1.383 1.837 1.209.573-.118 1.005-.548 1.164-1.088.065-.172.105-.356.105-.551 0-.859-.697-1.557-1.554-1.557zM5.2 10.417c-.858 0-1.556.698-1.556 1.557 0 .006.002.012.002.018 0 .003-.001.005-.001.008.001.854.693 1.547 1.548 1.548.541-.001 1.015-.278 1.292-.698.171-.249.272-.551.272-.875 0-.86-.698-1.558-1.557-1.558z"
+          /></svg
+        >stackshare</a
+      >
     </p>
+
+    <h2>things i make on the side</h2>
+    <ul class="projects">
+      <li>
+        <a href="https://curolia.com">
+          <img class="logo" src="logos/curolia.png" alt="" />
+          <span class="name">curolia</span>
+          <small>Remember every place you go.</small>
+        </a>
+      </li>
+      <li>
+        <a href="https://servicebeard.app">
+          <img class="logo" src="logos/servicebeard.png" alt="" />
+          <span class="name">servicebeard</span>
+          <small>Turn mailboxes into issue boards.</small>
+        </a>
+      </li>
+      <li>
+        <a href="https://updatemybrowser.org">
+          <img class="logo" src="logos/updatemybrowser.svg" alt="" />
+          <span class="name">updatemybrowser</span>
+          <small>Always a fresh browser.</small>
+        </a>
+      </li>
+      <li>
+        <a href="https://autodo.now">
+          <img class="logo" src="logos/autodo.svg" alt="" />
+          <span class="name">autodo</span>
+          <small>An assistant for family and business admin.</small>
+        </a>
+      </li>
+      <li>
+        <a href="https://examtraining.online">
+          <span class="logo" aria-hidden="true">📝</span>
+          <span class="name">examtraining</span>
+          <small>Practice for multiple choice exams.</small>
+        </a>
+      </li>
+      <li>
+        <a href="https://telefoonkluisje.nl">
+          <span class="logo" aria-hidden="true">📵</span>
+          <span class="name">telefoonkluisje</span>
+          <small>Phone lockers for more family time.</small>
+        </a>
+      </li>
+    </ul>
   </body>
 </html>
