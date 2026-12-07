@@ -2,13 +2,13 @@
 teams to build stunning products. I love to iterate fast and experiment, but
 also deeply care about the last tiny details.
 
-[<img src="icons/linkedin.svg" width="12" height="12" alt="" /> linkedin](https://www.linkedin.com/in/joramvandenboezem/)
+[<img src="icons/linkedin.svg" width="12" height="12" alt="" /> LinkedIn](https://www.linkedin.com/in/joramvandenboezem/)
 ·
-[<img src="icons/github.svg" width="12" height="12" alt="" /> github](https://github.com/hongaar)
+[<img src="icons/github.svg" width="12" height="12" alt="" /> GitHub](https://github.com/hongaar)
 ·
-[<img src="icons/stackshare.svg" width="12" height="12" alt="" /> stackshare](https://stackshare.io/hongaar)
+[<img src="icons/stackshare.svg" width="12" height="12" alt="" /> StackShare](https://stackshare.io/hongaar)
 
-#### things i make on the side
+#### Pet projects
 
 <table>
   <tr>
