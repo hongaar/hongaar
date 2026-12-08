@@ -134,6 +134,17 @@ async function load() {
         (b.end ?? Infinity) - (a.end ?? Infinity) ||
         (b.start ?? 0) - (a.start ?? 0),
     )
+    // Merge consecutive roles at the same company into one row.
+    .reduce((rows, p) => {
+      const last = rows.at(-1);
+      if (last?.org.name === p.org.name) {
+        last.title = [last.title, p.title].filter(Boolean).join(", ");
+        last.start = Math.min(last.start ?? Infinity, p.start ?? Infinity);
+      } else {
+        rows.push({ ...p });
+      }
+      return rows;
+    }, [])
     .slice(0, MAX_POSITIONS)
     .map((p) => ({ ...p, years: years(p.start, p.end, "now") }));
 
@@ -196,17 +207,23 @@ ${items.map(htmlItem).join("\n")}
 
 function mdItem({ org, title, years }) {
   const logo = org.logo
-    ? `<img src="${escape(org.logo)}" width="16" height="16" alt="" /> `
+    ? `<img src="${escape(org.logo)}" width="20" height="20" alt="" />`
     : "";
-  const name = org.url ? `[${org.name}](${org.url})` : org.name;
-  return `${logo}**${name}**${title ? ` · ${title}` : ""}${
-    years ? ` · <sub>${years}</sub>` : ""
-  }`;
+  const name = `<code>${escape(org.name)}</code>`;
+  return `  <tr>
+    <td width="28" valign="top">${logo}</td>
+    <td valign="top">${
+      org.url ? `<a href="${escape(org.url)}">${name}</a>` : name
+    }${title ? `<br /><sub>${escape(title)}</sub>` : ""}</td>
+    <td align="right" valign="top"><sub>${escape(years)}</sub></td>
+  </tr>`;
 }
 
 function mdSection(heading, items) {
   if (!items.length) return "";
-  return `\n#### ${heading}\n\n${items.map(mdItem).join("<br />\n")}\n`;
+  return `\n#### ${heading}\n\n<table>\n${items
+    .map(mdItem)
+    .join("\n")}\n</table>\n`;
 }
 
 function replaceBetween(text, file, start, end, content) {
@@ -248,7 +265,7 @@ await writeFile(
     "README.md",
     START,
     END,
-    `${mdSection("Work", positions)}${mdSection("Education", education)}\n`,
+    `\n${mdSection("Work", positions)}${mdSection("Education", education)}\n`,
   ),
 );
 
