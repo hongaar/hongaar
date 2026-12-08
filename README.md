@@ -62,12 +62,12 @@ also deeply care about the last tiny details.
     <td align="right" valign="top"><sub>2015 – 2017</sub></td>
   </tr>
   <tr>
-    <td width="28" valign="top"></td>
+    <td width="28" valign="top"><img src="logos/nabble.jpg" width="20" height="20" alt="" /></td>
     <td valign="top"><code>Nabble</code><br /><sub>Freelance Software Engineer</sub></td>
     <td align="right" valign="top"><sub>2011 – 2015</sub></td>
   </tr>
   <tr>
-    <td width="28" valign="top"></td>
+    <td width="28" valign="top"><img src="logos/minutecycles.png" width="20" height="20" alt="" /></td>
     <td valign="top"><code>Minute Cycles</code><br /><sub>Co-founder</sub></td>
     <td align="right" valign="top"><sub>2013 – 2015</sub></td>
   </tr>
