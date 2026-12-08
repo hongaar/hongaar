@@ -235,7 +235,7 @@ await writeFile(
     `${htmlSection("Work", positions)}${htmlSection(
       "Education",
       education,
-    )}    `,
+    )}\n    `,
   ),
 );
 
