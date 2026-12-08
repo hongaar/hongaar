@@ -40,3 +40,6 @@ also deeply care about the last tiny details.
     </td>
   </tr>
 </table>
+
+<!-- linkedin:start -->
+<!-- linkedin:end -->

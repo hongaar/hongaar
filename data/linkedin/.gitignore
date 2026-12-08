@@ -1,0 +1,5 @@
+# Only Positions.csv and Education.csv belong here; never commit the full export.
+*
+!.gitignore
+!Positions.csv
+!Education.csv
