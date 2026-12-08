@@ -1,0 +1,29 @@
+{
+  "Politie Nederland": {
+    "url": "https://www.politie.nl",
+    "logo": "logos/politie.png"
+  },
+  "Exivity": {
+    "url": "https://exivity.com",
+    "logo": "logos/exivity.svg"
+  },
+  "Ace & Tate": {
+    "url": "https://www.aceandtate.com",
+    "logo": "logos/aceandtate.png"
+  },
+  "Nabble": {
+    "logo": "logos/nabble.jpg"
+  },
+  "Minute Cycles": {
+    "logo": "logos/minutecycles.png"
+  },
+  "INFI B.V.": {
+    "url": "https://infi.nl",
+    "logo": "logos/infi.png"
+  },
+  "Buro Laga": {},
+  "Universiteit Utrecht": {
+    "url": "https://www.uu.nl",
+    "logo": "logos/uu.png"
+  }
+}

@@ -40,3 +40,47 @@ also deeply care about the last tiny details.
     </td>
   </tr>
 </table>
+
+<!-- linkedin:start -->
+
+#### Work
+
+<table>
+  <tr>
+    <td width="28" valign="top"><img src="logos/politie.png" width="20" height="20" alt="" /></td>
+    <td valign="top"><a href="https://www.politie.nl"><code>Politie Nederland</code></a><br /><sub>Software Engineer</sub></td>
+    <td align="right" valign="top"><sub>2024 – now</sub></td>
+  </tr>
+  <tr>
+    <td width="28" valign="top"><img src="logos/exivity.svg" width="20" height="20" alt="" /></td>
+    <td valign="top"><a href="https://exivity.com"><code>Exivity</code></a><br /><sub>CTO, Co-founder / Software Engineer</sub></td>
+    <td align="right" valign="top"><sub>2017 – 2022</sub></td>
+  </tr>
+  <tr>
+    <td width="28" valign="top"><img src="logos/aceandtate.png" width="20" height="20" alt="" /></td>
+    <td valign="top"><a href="https://www.aceandtate.com"><code>Ace &amp; Tate</code></a><br /><sub>Front-end Engineer</sub></td>
+    <td align="right" valign="top"><sub>2015 – 2017</sub></td>
+  </tr>
+  <tr>
+    <td width="28" valign="top"><img src="logos/nabble.jpg" width="20" height="20" alt="" /></td>
+    <td valign="top"><code>Nabble</code><br /><sub>Freelance Software Engineer</sub></td>
+    <td align="right" valign="top"><sub>2011 – 2015</sub></td>
+  </tr>
+  <tr>
+    <td width="28" valign="top"><img src="logos/minutecycles.png" width="20" height="20" alt="" /></td>
+    <td valign="top"><code>Minute Cycles</code><br /><sub>Co-founder</sub></td>
+    <td align="right" valign="top"><sub>2013 – 2015</sub></td>
+  </tr>
+</table>
+
+#### Education
+
+<table>
+  <tr>
+    <td width="28" valign="top"><img src="logos/uu.png" width="20" height="20" alt="" /></td>
+    <td valign="top"><a href="https://www.uu.nl"><code>Universiteit Utrecht</code></a><br /><sub>Bsc</sub></td>
+    <td align="right" valign="top"><sub>2004 – 2008</sub></td>
+  </tr>
+</table>
+
+<!-- linkedin:end -->

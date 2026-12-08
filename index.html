@@ -236,6 +236,90 @@
         }
       }
 
+      .timeline {
+        margin: 0 -0.75rem;
+        padding: 0;
+        list-style: none;
+
+        a,
+        .row {
+          display: flex;
+          align-items: center;
+          gap: 0.75rem;
+          padding: 0.5rem 0.75rem;
+          border-radius: 0.5rem;
+          text-decoration: none;
+        }
+
+        a {
+          transition: background-color 0.2s;
+
+          &:hover {
+            background: var(--hover);
+
+            .name {
+              text-decoration-color: currentColor;
+            }
+          }
+        }
+
+        .logo {
+          flex: none;
+          width: 1.75rem;
+          height: 1.75rem;
+          box-sizing: border-box;
+          border-radius: 0.375rem;
+          object-fit: contain;
+        }
+
+        img.logo {
+          padding: 0.15rem;
+
+          @media (prefers-color-scheme: dark) {
+            background: #f5f4f0;
+          }
+        }
+
+        .initial {
+          display: grid;
+          place-items: center;
+          font-family: "Fira Code", monospace;
+          font-size: 0.85rem;
+          color: var(--muted);
+          background: var(--hover);
+        }
+
+        .text {
+          flex: 1;
+          min-width: 0;
+        }
+
+        .name {
+          font-family: "Fira Code", monospace;
+          text-decoration: underline;
+          text-decoration-color: transparent;
+          text-underline-offset: 0.2em;
+          transition: text-decoration-color 0.2s;
+        }
+
+        small,
+        .years {
+          font-family: "Fira Sans", sans-serif;
+          font-size: 0.85rem;
+          line-height: 1.4;
+          color: var(--muted);
+        }
+
+        small {
+          display: block;
+        }
+
+        .years {
+          flex: none;
+          font-variant-numeric: tabular-nums;
+        }
+      }
+
       @keyframes rise {
         from {
           opacity: 0;
@@ -392,5 +476,75 @@
         </a>
       </li>
     </ul>
+    <!-- linkedin:start -->
+    <h2>Work</h2>
+    <ul class="timeline">
+      <li>
+        <a href="https://www.politie.nl">
+          <img class="logo" src="logos/politie.png" alt="" />
+          <span class="text">
+            <span class="name">Politie Nederland</span>
+            <small>Software Engineer</small>
+          </span>
+          <span class="years">2024 – now</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://exivity.com">
+          <img class="logo" src="logos/exivity.svg" alt="" />
+          <span class="text">
+            <span class="name">Exivity</span>
+            <small>CTO, Co-founder / Software Engineer</small>
+          </span>
+          <span class="years">2017 – 2022</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.aceandtate.com">
+          <img class="logo" src="logos/aceandtate.png" alt="" />
+          <span class="text">
+            <span class="name">Ace &amp; Tate</span>
+            <small>Front-end Engineer</small>
+          </span>
+          <span class="years">2015 – 2017</span>
+        </a>
+      </li>
+      <li>
+        <span class="row">
+          <img class="logo" src="logos/nabble.jpg" alt="" />
+          <span class="text">
+            <span class="name">Nabble</span>
+            <small>Freelance Software Engineer</small>
+          </span>
+          <span class="years">2011 – 2015</span>
+        </span>
+      </li>
+      <li>
+        <span class="row">
+          <img class="logo" src="logos/minutecycles.png" alt="" />
+          <span class="text">
+            <span class="name">Minute Cycles</span>
+            <small>Co-founder</small>
+          </span>
+          <span class="years">2013 – 2015</span>
+        </span>
+      </li>
+    </ul>
+
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li>
+        <a href="https://www.uu.nl">
+          <img class="logo" src="logos/uu.png" alt="" />
+          <span class="text">
+            <span class="name">Universiteit Utrecht</span>
+            <small>Bsc</small>
+          </span>
+          <span class="years">2004 – 2008</span>
+        </a>
+      </li>
+    </ul>
+
+    <!-- linkedin:end -->
   </body>
 </html>
