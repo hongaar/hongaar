@@ -207,12 +207,11 @@ ${items.map(htmlItem).join("\n")}
 
 function mdItem({ org, title, years }) {
   const logo = org.logo
-    ? `<img src="${escape(org.logo)}" width="20" height="20" alt="" />`
+    ? `<img src="${escape(org.logo)}" width="20" height="20" align="top" alt="" /> `
     : "";
   const name = `<code>${escape(org.name)}</code>`;
   return `  <tr>
-    <td width="28" valign="top">${logo}</td>
-    <td valign="top">${
+    <td valign="top">${logo}${
       org.url ? `<a href="${escape(org.url)}">${name}</a>` : name
     }${title ? `<br /><sub>${escape(title)}</sub>` : ""}</td>
     <td align="right" valign="top"><sub>${escape(years)}</sub></td>
