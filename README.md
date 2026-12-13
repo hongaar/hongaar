@@ -45,36 +45,16 @@ also deeply care about the last tiny details.
 
 <table>
   <tr>
-    <td valign="top"><img src="https://github.com/vercel.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>next.js</code></a><br /><sub>The React framework.</sub></td>
-    <td align="right" valign="top"><sub>★ 144k</sub></td>
+    <td width="25%" valign="top"><img src="https://github.com/vercel.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>next.js</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/shadcn-ui.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/shadcn-ui/ui/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>shadcn/ui</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/DefinitelyTyped.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/DefinitelyTyped/DefinitelyTyped/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>DefinitelyTyped</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/semantic-release.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/semantic-release/semantic-release/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>semantic-release</code></a></td>
   </tr>
   <tr>
-    <td valign="top"><img src="https://github.com/shadcn-ui.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/shadcn-ui/ui/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>shadcn/ui</code></a><br /><sub>Composable, accessible components.</sub></td>
-    <td align="right" valign="top"><sub>★ 131k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/DefinitelyTyped.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/DefinitelyTyped/DefinitelyTyped/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>DefinitelyTyped</code></a><br /><sub>High quality TypeScript type definitions.</sub></td>
-    <td align="right" valign="top"><sub>★ 52k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/semantic-release.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/semantic-release/semantic-release/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>semantic-release</code></a><br /><sub>Automated versioning and publishing.</sub></td>
-    <td align="right" valign="top"><sub>★ 24k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/you-dont-need.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>you-dont-need-lodash</code></a><br /><sub>Native alternatives to Lodash methods.</sub></td>
-    <td align="right" valign="top"><sub>★ 19k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/yargs.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/yargs/yargs/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>yargs</code></a><br /><sub>Command-line argument parsing.</sub></td>
-    <td align="right" valign="top"><sub>★ 12k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/enquirer.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/enquirer/enquirer/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>enquirer</code></a><br /><sub>Stylish command-line prompts.</sub></td>
-    <td align="right" valign="top"><sub>★ 8k</sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="https://github.com/fancyapps.png?size=40" width="20" height="20" align="top" alt="" /> <a href="https://github.com/fancyapps/fancybox/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>fancybox</code></a><br /><sub>Lightbox for images and videos.</sub></td>
-    <td align="right" valign="top"><sub>★ 7k</sub></td>
+    <td width="25%" valign="top"><img src="https://github.com/you-dont-need.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>you-dont-need-lodash</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/yargs.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/yargs/yargs/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>yargs</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/enquirer.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/enquirer/enquirer/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>enquirer</code></a></td>
+    <td width="25%" valign="top"><img src="https://github.com/fancyapps.png?size=40" width="16" height="16" align="top" alt="" /> <a href="https://github.com/fancyapps/fancybox/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"><code>fancybox</code></a></td>
   </tr>
 </table>
 

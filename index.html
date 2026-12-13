@@ -320,6 +320,46 @@
         }
       }
 
+      .repos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(15em, 1fr));
+        gap: 0.25rem;
+        margin: 0 -0.75rem;
+        padding: 0;
+        list-style: none;
+
+        a {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+          padding: 0.4rem 0.75rem;
+          border-radius: 0.5rem;
+          white-space: nowrap;
+          text-decoration-color: transparent;
+          transition:
+            background-color 0.2s,
+            text-decoration-color 0.2s;
+
+          &:hover {
+            background: var(--hover);
+            text-decoration-color: currentColor;
+          }
+        }
+
+        img {
+          flex: none;
+          width: 1.25rem;
+          height: 1.25rem;
+          box-sizing: border-box;
+          border-radius: 0.25rem;
+
+          @media (prefers-color-scheme: dark) {
+            padding: 0.1rem;
+            background: #f5f4f0;
+          }
+        }
+      }
+
       @keyframes rise {
         from {
           opacity: 0;
@@ -477,109 +517,71 @@
       </li>
     </ul>
     <h2>Open source contributions</h2>
-    <ul class="timeline">
+    <ul class="repos">
       <li>
         <a
           href="https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
-          ><img
-            class="logo"
-            src="https://github.com/vercel.png?size=56"
-            alt=""
-          /><span class="text"
-            ><span class="name">next.js</span
-            ><small>The React framework.</small></span
-          ><span class="years">★ 144k</span></a
+          ><img src="https://github.com/vercel.png?size=40" alt="" />next.js</a
         >
       </li>
       <li>
         <a
           href="https://github.com/shadcn-ui/ui/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/shadcn-ui.png?size=56"
+            src="https://github.com/shadcn-ui.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">shadcn/ui</span
-            ><small>Composable, accessible components.</small></span
-          ><span class="years">★ 131k</span></a
+          />shadcn/ui</a
         >
       </li>
       <li>
         <a
           href="https://github.com/DefinitelyTyped/DefinitelyTyped/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/DefinitelyTyped.png?size=56"
+            src="https://github.com/DefinitelyTyped.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">DefinitelyTyped</span
-            ><small>High quality TypeScript type definitions.</small></span
-          ><span class="years">★ 52k</span></a
+          />DefinitelyTyped</a
         >
       </li>
       <li>
         <a
           href="https://github.com/semantic-release/semantic-release/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/semantic-release.png?size=56"
+            src="https://github.com/semantic-release.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">semantic-release</span
-            ><small>Automated versioning and publishing.</small></span
-          ><span class="years">★ 24k</span></a
+          />semantic-release</a
         >
       </li>
       <li>
         <a
           href="https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/you-dont-need.png?size=56"
+            src="https://github.com/you-dont-need.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">you-dont-need-lodash</span
-            ><small>Native alternatives to Lodash methods.</small></span
-          ><span class="years">★ 19k</span></a
+          />you-dont-need-lodash</a
         >
       </li>
       <li>
         <a
           href="https://github.com/yargs/yargs/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
-          ><img
-            class="logo"
-            src="https://github.com/yargs.png?size=56"
-            alt=""
-          /><span class="text"
-            ><span class="name">yargs</span
-            ><small>Command-line argument parsing.</small></span
-          ><span class="years">★ 12k</span></a
+          ><img src="https://github.com/yargs.png?size=40" alt="" />yargs</a
         >
       </li>
       <li>
         <a
           href="https://github.com/enquirer/enquirer/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/enquirer.png?size=56"
+            src="https://github.com/enquirer.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">enquirer</span
-            ><small>Stylish command-line prompts.</small></span
-          ><span class="years">★ 8k</span></a
+          />enquirer</a
         >
       </li>
       <li>
         <a
           href="https://github.com/fancyapps/fancybox/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
           ><img
-            class="logo"
-            src="https://github.com/fancyapps.png?size=56"
+            src="https://github.com/fancyapps.png?size=40"
             alt=""
-          /><span class="text"
-            ><span class="name">fancybox</span
-            ><small>Lightbox for images and videos.</small></span
-          ><span class="years">★ 7k</span></a
+          />fancybox</a
         >
       </li>
     </ul>
