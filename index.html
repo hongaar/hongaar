@@ -320,6 +320,46 @@
         }
       }
 
+      .repos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(15em, 1fr));
+        gap: 0.25rem;
+        margin: 0 -0.75rem;
+        padding: 0;
+        list-style: none;
+
+        a {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+          padding: 0.4rem 0.75rem;
+          border-radius: 0.5rem;
+          white-space: nowrap;
+          text-decoration-color: transparent;
+          transition:
+            background-color 0.2s,
+            text-decoration-color 0.2s;
+
+          &:hover {
+            background: var(--hover);
+            text-decoration-color: currentColor;
+          }
+        }
+
+        img {
+          flex: none;
+          width: 1.25rem;
+          height: 1.25rem;
+          box-sizing: border-box;
+          border-radius: 0.25rem;
+
+          @media (prefers-color-scheme: dark) {
+            padding: 0.1rem;
+            background: #f5f4f0;
+          }
+        }
+      }
+
       @keyframes rise {
         from {
           opacity: 0;
@@ -476,6 +516,76 @@
         </a>
       </li>
     </ul>
+    <h2>Open source contributions</h2>
+    <ul class="repos">
+      <li>
+        <a
+          href="https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img src="https://github.com/vercel.png?size=40" alt="" />next.js</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/shadcn-ui/ui/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/shadcn-ui.png?size=40"
+            alt=""
+          />shadcn/ui</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/DefinitelyTyped/DefinitelyTyped/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/DefinitelyTyped.png?size=40"
+            alt=""
+          />DefinitelyTyped</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/semantic-release/semantic-release/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/semantic-release.png?size=40"
+            alt=""
+          />semantic-release</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/you-dont-need.png?size=40"
+            alt=""
+          />you-dont-need-lodash</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/yargs/yargs/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img src="https://github.com/yargs.png?size=40" alt="" />yargs</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/enquirer/enquirer/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/enquirer.png?size=40"
+            alt=""
+          />enquirer</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://github.com/fancyapps/fancybox/pulls?q=is%3Apr+author%3Ahongaar+is%3Amerged"
+          ><img
+            src="https://github.com/fancyapps.png?size=40"
+            alt=""
+          />fancybox</a
+        >
+      </li>
+    </ul>
+
     <!-- linkedin:start -->
     <h2>Work</h2>
     <ul class="timeline">
