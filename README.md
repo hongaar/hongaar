@@ -13,7 +13,7 @@ also deeply care about the last tiny details.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://curolia.com"><img src="logos/curolia.png" width="36" height="36" alt="" /><br /><code>curolia</code></a><br />
+      <a href="https://curolia.com"><img src="logos/curolia.svg" width="36" height="36" alt="" /><br /><code>curolia</code></a><br />
       <sub>Remember every place you go.</sub>
     </td>
     <td width="33%" valign="top">
